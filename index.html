@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Instituto Brasileiro Amando (IBA) — Educação, Qualificação Profissional e Apoio ao Empreendedor em Manaus, Amazonas." />
+  <title>IBA — Instituto Brasileiro Amando | Educação e Qualificação Profissional</title>
+
+  <!-- Tipografia limpa e legível -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="Instituto Brasileiro Amando - Início">
+        <svg class="brand-logo" width="64" height="28" viewBox="0 0 110 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Letra I -->
+          <rect x="2" y="5" width="11" height="36" rx="2" fill="#081840"/>
+          <!-- Letra B -->
+          <path d="M23 5H43C50.2 5 55 8.8 55 14.6C55 18.7 52.6 21.6 48.7 22.8C53.5 24 56.5 27.3 56.5 32.1C56.5 38.4 51.3 41 43.4 41H23V5ZM33.5 19.3H41.4C44.3 19.3 46 18 46 15.8C46 13.6 44.3 12.4 41.4 12.4H33.5V19.3ZM33.5 33.5H42.2C45.4 33.5 47.3 32.2 47.3 29.8C47.3 27.4 45.3 26.1 42.1 26.1H33.5V33.5Z" fill="#081840"/>
+          <!-- Letra A estilizada em dourado -->
+          <path d="M81.5 5H91.5L108 41H96.8L93.4 33.2H79.4L76 41H65L81.5 5ZM82.5 25.6H90.3L86.4 16.3L82.5 25.6Z" fill="#F5C418"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Instituto Brasileiro Amando</span>
+          <span class="brand-sub">Preparação para o futuro</span>
+        </div>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#taxa-manutencao">Taxa de manutenção</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="#"
+          class="btn btn-whatsapp btn-sm"
+          data-wa-message="Olá! Vim pelo site do Instituto Brasileiro Amando (IBA) e gostaria de mais informações sobre os projetos."
+        >
+          <i class="bi bi-whatsapp" aria-hidden="true"></i>
+          <span>WhatsApp</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <nav class="nav-mobile" id="mobileNav" aria-label="Navegação mobile" hidden>
+      <div class="container nav-mobile-inner">
+        <a href="#projetos" class="mobile-link">Conheça nossos projetos</a>
+        <a href="#taxa-manutencao" class="mobile-link">Sobre a taxa de manutenção</a>
+        <a href="#contato" class="mobile-link">Informações e contato</a>
+        <a
+          href="#"
+          class="btn btn-whatsapp btn-block"
+          data-wa-message="Olá! Vim pelo site do Instituto Brasileiro Amando (IBA) e gostaria de mais informações sobre os projetos."
+        >
+          <i class="bi bi-whatsapp" aria-hidden="true"></i>
+          <span>Falar no WhatsApp</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Apresentação institucional -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-location">
+          <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+          <span>Manaus – Amazonas</span>
+        </div>
+
+        <h1 class="hero-title">Educação e Qualificação Profissional</h1>
+
+        <p class="hero-lead">
+          Preparação para o futuro por meio de projetos sociais, apoio escolar,
+          capacitação para o primeiro emprego e orientação contábil para empreendedores MEI.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projetos" class="btn btn-primary">
+            <span>Conheça nossos projetos</span>
+            <i class="bi bi-arrow-down-short" aria-hidden="true"></i>
+          </a>
+          <a
+            href="#"
+            class="btn btn-whatsapp"
+            data-wa-message="Olá! Vim pelo site do Instituto Brasileiro Amando (IBA) e gostaria de informações sobre inscrições e agendamentos."
+          >
+            <i class="bi bi-whatsapp" aria-hidden="true"></i>
+            <span>Falar pelo WhatsApp</span>
+          </a>
+        </div>
+
+        <div class="audience-strip" aria-label="Públicos atendidos">
+          <a href="#projeto-60" class="audience-pill">
+            <i class="bi bi-flower1" aria-hidden="true"></i>
+            <span>Mulheres 60+ (Gratuito)</span>
+          </a>
+          <a href="#projeto-reforco" class="audience-pill">
+            <i class="bi bi-book" aria-hidden="true"></i>
+            <span>Reforço Escolar (5 a 10 anos)</span>
+          </a>
+          <a href="#projeto-emprego" class="audience-pill">
+            <i class="bi bi-briefcase" aria-hidden="true"></i>
+            <span>Meu Primeiro Emprego</span>
+          </a>
+          <a href="#projeto-mei" class="audience-pill">
+            <i class="bi bi-calculator" aria-hidden="true"></i>
+            <span>Apoio ao Empreendedor MEI</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section class="projects-section" id="projetos">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-title-wrap">
+              <span class="accent-bar" aria-hidden="true"></span>
+              <h2 class="section-title">Conheça nossos projetos</h2>
+            </div>
+            <p class="section-subtitle">
+              Escolha a iniciativa ideal para você ou sua família e tire suas dúvidas diretamente pelo WhatsApp.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filtrar projetos">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+            <button type="button" class="filter-tab" data-filter="gratuito" role="tab" aria-selected="false">Gratuito</button>
+            <button type="button" class="filter-tab" data-filter="educacao" role="tab" aria-selected="false">Educação</button>
+            <button type="button" class="filter-tab" data-filter="mei" role="tab" aria-selected="false">MEI</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Card 1: Empreendedorismo 60+ -->
+          <article class="project-card" id="projeto-60" data-category="gratuito">
+            <div class="card-media">
+              <img
+                src="img/empreendedorismo-60.jpg"
+                alt="Mulheres participando de oficina de artesanato no projeto Empreendedorismo 60+"
+                loading="lazy"
+              />
+              <span class="media-badge badge-free">
+                <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                100% Gratuito
+              </span>
+            </div>
+
+            <div class="card-body">
+              <span class="card-kicker">
+                <i class="bi bi-people" aria-hidden="true"></i>
+                Convivência e geração de renda
+              </span>
+              <h3 class="card-title">Empreendedorismo 60+</h3>
+              <p class="card-audience">Exclusivo para mulheres a partir de 60 anos</p>
+              <p class="card-desc">
+                Promovendo a valorização da mulher idosa, a autonomia e o envelhecimento ativo por meio do artesanato.
+              </p>
+
+              <ul class="check-list">
+                <li><i class="bi bi-check2" aria-hidden="true"></i><span>Oficinas de artesanato</span></li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i><span>Desenvolvimento de habilidades manuais</span></li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i><span>Criatividade e empreendedorismo feminino</span></li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i><span>Convivência e socialização</span></li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i><span>Incentivo à geração de renda</span></li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i><span>Fortalecimento da autoestima e autonomia</span></li>
+              </ul>
+
+              <div class="card-footer">
+                <div class="pricing-box">
+                  <span class="pricing-meta">Vagas limitadas</span>
+                  <strong class="pricing-value is-free">Participação 100% gratuita</strong>
+                </div>
+
+                <a
+                  href="#"
+                  class="btn btn-primary btn-block"
+                  data-wa-message="Olá! Gostaria de informações e inscrição no projeto Empreendedorismo 60+ (participação gratuita) do Instituto Brasileiro Amando."
+                >
+                  <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                  <span>Informações e inscrições</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Educação – Reforço Escolar -->
+          <article class="project-card" id="projeto-reforco" data-category="educacao">
+            <div class="card-media">
+              <img
+                src="img/reforco-escolar.jpg"
+                alt="Crianças em atividade de acompanhamento escolar com professora"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="card-body">
+              <span class="card-kicker">
+                <i class="bi bi-book" aria-hidden="true"></i>
+                Educação e apoio escolar
+              </span>
+              <h3 class="card-title">Educação – Reforço Escolar</h3>
+              <p class="card-audience">Crianças de 5 a 10 anos</p>
+              <p class="card-desc">
+                Promovendo o desenvolvimento educacional e fortalecendo a aprendizagem das crianças.
+              </p>
+
+              <ul class="check-list">
+                <li><i class="bi bi-check2" aria-hidden="true"></i><span>Alfabetização</span></li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i><span>Leitura e escrita</span></li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i><span>Acompanhamento das tarefas escolares</span></li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i><span>Desenvolvimento da aprendizagem</span></li>
+              </ul>
+
+              <div class="card-footer">
+                <div class="pricing-box">
+                  <span class="pricing-meta">Vagas limitadas · Taxa de manutenção</span>
+                  <strong class="pricing-value">R$ 150,00</strong>
+                </div>
+
+                <a
+                  href="#"
+                  class="btn btn-primary btn-block"
+                  data-wa-message="Olá! Gostaria de informações e inscrição no projeto Educação – Reforço Escolar (crianças de 5 a 10 anos) do Instituto Brasileiro Amando."
+                >
+                  <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                  <span>Informações e inscrições</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Meu Primeiro Emprego -->
+          <article class="project-card" id="projeto-emprego" data-category="educacao">
+            <div class="card-media">
+              <img
+                src="img/primeiro-emprego.jpg"
+                alt="Jovens estudantes em sala de aula durante capacitação profissional"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="card-body">
+              <span class="card-kicker">
+                <i class="bi bi-briefcase" aria-hidden="true"></i>
+                Capacitação profissional
+              </span>
+              <h3 class="card-title">Meu Primeiro Emprego</h3>
+              <p class="card-audience">Preparação para o mercado de trabalho</p>
+              <p class="card-desc">
+                Desenvolvendo conhecimentos e habilidades profissionais para ampliar as oportunidades de ingresso no mercado de trabalho.
+              </p>
+
+              <ul class="check-list">
+                <li><i class="bi bi-check2" aria-hidden="true"></i><span>Apoio Administrativo</span></li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i><span>Auxiliar Financeiro</span></li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i><span>Auxiliar de Departamento Pessoal</span></li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i><span>Contabilidade Básica</span></li>
+              </ul>
+
+              <div class="card-footer">
+                <div class="pricing-box">
+                  <span class="pricing-meta">Vagas limitadas · Taxa de manutenção</span>
+                  <strong class="pricing-value">R$ 150,00</strong>
+                </div>
+
+                <a
+                  href="#"
+                  class="btn btn-primary btn-block"
+                  data-wa-message="Olá! Gostaria de informações e inscrição no projeto Meu Primeiro Emprego do Instituto Brasileiro Amando."
+                >
+                  <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                  <span>Informações e inscrições</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: MEI – Apoio ao Empreendedor -->
+          <article class="project-card" id="projeto-mei" data-category="mei">
+            <div class="card-media">
+              <img
+                src="img/apoio-mei.jpg"
+                alt="Atendimento individualizado de orientação contábil para empreendedor MEI"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="card-body">
+              <span class="card-kicker">
+                <i class="bi bi-calculator" aria-hidden="true"></i>
+                Apoio ao empreendedorismo
+              </span>
+              <h3 class="card-title">MEI – Apoio ao Empreendedor</h3>
+
+              <div class="accountant-banner">
+                <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+                <span>AQUI TEM CONTADOR!</span>
+              </div>
+
+              <p class="card-desc">
+                Orientação e apoio especializado para formalizar, regularizar, organizar e desenvolver seu negócio.
+              </p>
+
+              <p class="mei-helper-text">
+                Toque em um serviço abaixo se quiser já enviar o assunto selecionado:
+              </p>
+
+              <ul class="check-list mei-service-list" id="meiServiceList">
+                <li data-service="Abertura e formalização do MEI" tabindex="0" role="button" aria-pressed="false">
+                  <i class="bi bi-check2" aria-hidden="true"></i><span>Abertura e formalização do MEI</span>
+                </li>
+                <li data-service="Regularização de pendências" tabindex="0" role="button" aria-pressed="false">
+                  <i class="bi bi-check2" aria-hidden="true"></i><span>Regularização de pendências</span>
+                </li>
+                <li data-service="Emissão de notas fiscais" tabindex="0" role="button" aria-pressed="false">
+                  <i class="bi bi-check2" aria-hidden="true"></i><span>Emissão de notas fiscais</span>
+                </li>
+                <li data-service="Declaração anual do MEI" tabindex="0" role="button" aria-pressed="false">
+                  <i class="bi bi-check2" aria-hidden="true"></i><span>Declaração anual do MEI</span>
+                </li>
+                <li data-service="Parcelamento de débitos" tabindex="0" role="button" aria-pressed="false">
+                  <i class="bi bi-check2" aria-hidden="true"></i><span>Parcelamento de débitos</span>
+                </li>
+                <li data-service="Contratação de empregado" tabindex="0" role="button" aria-pressed="false">
+                  <i class="bi bi-check2" aria-hidden="true"></i><span>Contratação de empregado</span>
+                </li>
+                <li data-service="Desenquadramento do MEI" tabindex="0" role="button" aria-pressed="false">
+                  <i class="bi bi-check2" aria-hidden="true"></i><span>Desenquadramento do MEI</span>
+                </li>
+                <li data-service="Planejamento previdenciário e aposentadoria do MEI" tabindex="0" role="button" aria-pressed="false">
+                  <i class="bi bi-check2" aria-hidden="true"></i><span>Planejamento previdenciário e aposentadoria do MEI</span>
+                </li>
+              </ul>
+
+              <div class="card-footer">
+                <div class="pricing-box">
+                  <span class="pricing-meta">Taxa fixa por qualquer serviço listado</span>
+                  <strong class="pricing-value">R$ 150,00</strong>
+                  <span class="pricing-note">
+                    <i class="bi bi-calendar-check" aria-hidden="true"></i>
+                    Atendimento por agendamento
+                  </span>
+                </div>
+
+                <a
+                  href="#"
+                  id="meiCtaBtn"
+                  class="btn btn-primary btn-block"
+                  data-wa-message="Olá! Gostaria de informações e agendamento para o serviço MEI – Apoio ao Empreendedor do Instituto Brasileiro Amando."
+                >
+                  <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                  <span>Informações e agendamentos</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre a taxa de manutenção -->
+    <section class="maintenance-section" id="taxa-manutencao">
+      <div class="container">
+        <div class="maintenance-card">
+          <div class="maintenance-icon" aria-hidden="true">
+            <i class="bi bi-info-circle"></i>
+          </div>
+          <div class="maintenance-content">
+            <h2>Sobre a taxa de manutenção</h2>
+            <p>
+              As contribuições destinadas à manutenção dos projetos auxiliam na continuidade das atividades,
+              na conservação do espaço e na sustentabilidade das ações sociais da instituição.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contact-section" id="contato">
+      <div class="container">
+        <div class="contact-box">
+          <span class="contact-kicker">Atendimento direto</span>
+          <h2 class="contact-title">Vamos conversar?</h2>
+          <p class="contact-subtitle">
+            Informações, inscrições e agendamentos diretamente com a equipe do IBA.
+          </p>
+
+          <div class="contact-actions">
+            <a
+              href="#"
+              class="btn btn-whatsapp btn-lg"
+              data-wa-message="Olá! Vim pelo site do Instituto Brasileiro Amando (IBA) e gostaria de atendimento."
+            >
+              <i class="bi bi-whatsapp" aria-hidden="true"></i>
+              <span>WhatsApp · (92) 9927-8058</span>
+            </a>
+
+            <a href="tel:+559233021849" class="btn btn-outline btn-lg">
+              <i class="bi bi-telephone" aria-hidden="true"></i>
+              <span>(92) 3302-1849</span>
+            </a>
+          </div>
+
+          <div class="contact-location">
+            <i class="bi bi-geo-alt" aria-hidden="true"></i>
+            <span>Manaus – Amazonas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <svg width="72" height="30" viewBox="0 0 110 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="5" width="11" height="36" rx="2" fill="#FFFFFF"/>
+          <path d="M23 5H43C50.2 5 55 8.8 55 14.6C55 18.7 52.6 21.6 48.7 22.8C53.5 24 56.5 27.3 56.5 32.1C56.5 38.4 51.3 41 43.4 41H23V5ZM33.5 19.3H41.4C44.3 19.3 46 18 46 15.8C46 13.6 44.3 12.4 41.4 12.4H33.5V19.3ZM33.5 33.5H42.2C45.4 33.5 47.3 32.2 47.3 29.8C47.3 27.4 45.3 26.1 42.1 26.1H33.5V33.5Z" fill="#FFFFFF"/>
+          <path d="M81.5 5H91.5L108 41H96.8L93.4 33.2H79.4L76 41H65L81.5 5ZM82.5 25.6H90.3L86.4 16.3L82.5 25.6Z" fill="#F5C418"/>
+        </svg>
+        <p class="footer-name">Instituto Brasileiro Amando</p>
+        <p class="footer-tagline">Preparação para o futuro</p>
+      </div>
+
+      <div class="footer-meta">
+        <p>Manaus – Amazonas · WhatsApp (92) 9927-8058 · Tel. (92) 3302-1849</p>
+        <p class="footer-disclaimer">Imagens meramente ilustrativas.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Atalho flutuante discreto para WhatsApp -->
+  <a
+    href="#"
+    class="wa-float"
+    aria-label="Conversar pelo WhatsApp"
+    data-wa-message="Olá! Vim pelo site do Instituto Brasileiro Amando (IBA) e gostaria de mais informações."
+  >
+    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+    <span class="wa-float-label">Fale conosco</span>
+  </a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
