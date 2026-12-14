@@ -5,9 +5,9 @@
 (function () {
   "use strict";
 
-  // Número oficial do WhatsApp do cliente (formato internacional sem símbolos)
-  // Exibido no material como: (92) 9927-8058
-  const WHATSAPP_NUMBER = "559299278058";
+  // Número oficial do WhatsApp (formato internacional sem símbolos)
+  // Contato: (92) 99518-9013
+  const WHATSAPP_NUMBER = "5592995189013";
 
   /**
    * Monta a URL oficial do WhatsApp com mensagem codificada.
