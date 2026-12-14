@@ -100,8 +100,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid rgba(255, 201, 40, .8
 .mei-callout { color: var(--gold); font-size: clamp(1.3rem, 5.5vw, 2rem); font-weight: 800; line-height: 1.15; text-transform: uppercase; }
 .mei-services { font-size: .86rem; }
 .mei-services b { padding-inline: 2px; color: var(--gold); }
-.mei-service-list { gap: 3px; }
-.mei-service-list li { margin-inline: -7px; padding: 3px 7px; border: 1px solid transparent; border-radius: 8px; cursor: pointer; transition: background .15s ease, border-color .15s ease; }
+.mei-service-list { gap: 2px; }
+.mei-service-list li { margin-inline: -7px; padding: 2px 7px; border: 1px solid transparent; border-radius: 8px; color: #1d2941; font-size: .9rem; line-height: 1.35; cursor: pointer; transition: background .15s ease, border-color .15s ease; }
+.mei-service-list li > i { font-size: 1rem; line-height: 1.35; }
 .mei-price-line { font-size: .78rem; white-space: nowrap; }
 .mei-service-list li:hover { background: #f7f8fa; }
 .mei-service-list li.is-selected { border-color: #f1d16c; background: #fff9e5; }
